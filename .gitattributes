@@ -1,0 +1,6 @@
+*.md linguist-documentation
+tests/fixtures/** linguist-detectable=false
+*.vcf linguist-detectable=false
+*.tsv linguist-detectable=false
+*.csv linguist-detectable=false
+*.json linguist-detectable=false
